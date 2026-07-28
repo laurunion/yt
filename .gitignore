@@ -1,0 +1,4 @@
+.env
+yt_tracker.db
+__pycache__/
+*.pyc
